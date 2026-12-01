@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a:hover{
+    color: green;
+}
+/* a:visited{
+    color: yellowgreen;
+} */
+ a:active{
+    color: aqua;
+ }
+
+ /* a:visited{
+    color: black;
+ } */
+
+ body{
+    color: darkblue;
+ }
+
+.parent-container {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    box-sizing: border-box;;
+}
+
+.child-container {
+    padding: 30px;
+    box-sizing: border-box;
+    margin: 10px;
+}
